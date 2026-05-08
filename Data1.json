@@ -1,0 +1,228 @@
+{
+  "lastOrderNum": 10,
+  "orders": [
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "Microsort",
+      "orderNumber": "ORD-0001",
+      "quantity": 516,
+      "sampleId": "S-001",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "Apple",
+      "orderNumber": "ORD-0002",
+      "quantity": 108,
+      "sampleId": "S-002",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "samsung mobile",
+      "orderNumber": "ORD-0003",
+      "quantity": 290,
+      "sampleId": "S-003",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "oppo",
+      "orderNumber": "ORD-0004",
+      "quantity": 30,
+      "sampleId": "S-004",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "xiaomi",
+      "orderNumber": "ORD-0005",
+      "quantity": 395,
+      "sampleId": "S-005",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "vivo",
+      "orderNumber": "ORD-0006",
+      "quantity": 168,
+      "sampleId": "S-006",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "samsung mobile",
+      "orderNumber": "ORD-0007",
+      "quantity": 683,
+      "sampleId": "S-007",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "Apple",
+      "orderNumber": "ORD-0008",
+      "quantity": 15,
+      "sampleId": "S-008",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "Google",
+      "orderNumber": "ORD-0009",
+      "quantity": 865,
+      "sampleId": "S-009",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-05-08 14:30:49",
+      "customer": "samsung mobile",
+      "orderNumber": "ORD-0010",
+      "quantity": 243,
+      "sampleId": "S-010",
+      "status": "RELEASE"
+    }
+  ],
+  "productionQueue": [
+    {
+      "avgProductionTime": 0.5,
+      "id": "S-001",
+      "inventory": 8023,
+      "name": "Mobile UFS 512GB",
+      "yieldRate": 0.8
+    },
+    {
+      "avgProductionTime": 2,
+      "id": "S-002",
+      "inventory": 2088,
+      "name": "SERVER DRAM 128GB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 3,
+      "id": "S-003",
+      "inventory": 4198,
+      "name": "Mobile UFS 512GB",
+      "yieldRate": 0.6
+    },
+    {
+      "avgProductionTime": 3,
+      "id": "S-004",
+      "inventory": 3814,
+      "name": "PC SSD 1TB",
+      "yieldRate": 0.9
+    },
+    {
+      "avgProductionTime": 2.5,
+      "id": "S-005",
+      "inventory": 5639,
+      "name": "Server SSD 4TB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 3,
+      "id": "S-006",
+      "inventory": 3666,
+      "name": "Server SSD 4TB",
+      "yieldRate": 0.8
+    },
+    {
+      "avgProductionTime": 3,
+      "id": "S-007",
+      "inventory": 7191,
+      "name": "Server SSD 4TB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 0.5,
+      "id": "S-008",
+      "inventory": 7411,
+      "name": "Server SSD 4TB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 1.5,
+      "id": "S-009",
+      "inventory": 5610,
+      "name": "HBM",
+      "yieldRate": 0.8
+    },
+    {
+      "avgProductionTime": 0.5,
+      "id": "S-010",
+      "inventory": 4778,
+      "name": "Mobile DRAM 12GB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 1,
+      "id": "S-011",
+      "inventory": 5816,
+      "name": "Mobile UFS 512GB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 2.5,
+      "id": "S-012",
+      "inventory": 1887,
+      "name": "Mobile DRAM 12GB",
+      "yieldRate": 0.9
+    },
+    {
+      "avgProductionTime": 1,
+      "id": "S-013",
+      "inventory": 5813,
+      "name": "SERVER DRAM 256GB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 1.5,
+      "id": "S-014",
+      "inventory": 158,
+      "name": "Server SSD 4TB",
+      "yieldRate": 0.8
+    },
+    {
+      "avgProductionTime": 2.5,
+      "id": "S-015",
+      "inventory": 6503,
+      "name": "PC SSD 1TB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 2.5,
+      "id": "S-016",
+      "inventory": 185,
+      "name": "PC SSD 1TB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 2.5,
+      "id": "S-017",
+      "inventory": 3461,
+      "name": "PC SSD 1TB",
+      "yieldRate": 0.6
+    },
+    {
+      "avgProductionTime": 3,
+      "id": "S-018",
+      "inventory": 2461,
+      "name": "HBM",
+      "yieldRate": 0.6
+    },
+    {
+      "avgProductionTime": 2.5,
+      "id": "S-019",
+      "inventory": 7247,
+      "name": "SERVER DRAM 128GB",
+      "yieldRate": 0.7
+    },
+    {
+      "avgProductionTime": 0.5,
+      "id": "S-020",
+      "inventory": 2375,
+      "name": "Server SSD 4TB",
+      "yieldRate": 0.6
+    }
+  ],
+  "samples": []
+}

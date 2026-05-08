@@ -1,0 +1,33 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.ipch
+*.VC.db
+*.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.vsidx
+
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.dll
+
+# NuGet (패키지 바이너리 제외, config는 포함)
+packages/*/lib/
+packages/*/build/
+packages/*.nupkg
+packages/*.p7s
+
+# Runtime data
+Data.json
+test_tmp_*.json
